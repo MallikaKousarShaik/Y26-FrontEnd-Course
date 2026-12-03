@@ -1,0 +1,27 @@
+body {
+    background-color: rgb(187, 216, 225);
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+h1 {
+    color: rgba(17, 80, 103, 0.427);
+    padding: 15px;
+}
+
+h2 {
+    color: rgb(4, 35, 36);
+}
+
+p {
+    color: black;
+    font-size: 18px;
+}
+
+button {
+    background-color: rgb(10, 43, 70);
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+}

@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Styled Table</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fceef7;
+            margin: 30px;
+        }
+
+        h2 {
+            text-align: center;
+            color: #8e276b;
+            text-transform: uppercase;
+        }
+
+        table {
+            width: 60%;
+            margin: 30px auto;
+            border-collapse: collapse;
+            background-color: white;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        caption {
+            font-size: 18px;
+            font-weight: bold;
+            color: #8e276b;
+            padding: 15px;
+        }
+
+        th {
+            background-color: rgb(243, 167, 221);
+            color: #4a1540;
+            padding: 15px;
+            font-size: 16px;
+        }
+
+        td {
+            border: 1px solid #e5b5d5;
+            padding: 12px;
+            text-align: center;
+            color: #333;
+        }
+
+        tr:nth-child(even) {
+            background-color: #fce4f2;
+        }
+
+        tr:nth-child(odd) {
+            background-color: #fff8fc;
+        }
+
+        tr:hover {
+            background-color: #f5c1e3;
+            transition: 0.3s;
+        }
+
+        th {
+            border: 1px solid #d88abb;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Student Details</h2>
+
+    <table>
+        <caption>College Student Details</caption>
+
+        <tr>
+            <th>Department</th>
+            <th>Student Name</th>
+            <th>Year</th>
+        </tr>
+
+        <tr>
+            <td rowspan="2">CSE</td>
+            <td>Maalika</td>
+            <td>II</td>
+        </tr>
+
+        <tr>
+            <td>Kousar</td>
+            <td>III</td>
+        </tr>
+
+        <tr>
+            <td>ECE</td>
+            <td>Mehar</td>
+            <td>II</td>
+        </tr>
+
+    </table>
+
+</body>
+</html>
